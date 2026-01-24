@@ -70,7 +70,8 @@ I didn't know the classical terminology, so I created my own:
 - Digitized using Gemini 3.0 Pro (January 2026)
 - [Digitization process notes](diary/digitization_notes.md)
 
-**Original Scans**: [View all original diary pages (Google Drive - read-only)](LINK_TO_BE_ADDED)  
+**Original Scans**: [View all original diary pages (Google Drive - read-only)](https://drive.google.com/drive/folders/1egdb69C4Lxw0iWeQmiVSNyXfpd-_Ps2O?usp=sharing)
+
 **Sample Pages**: [See sample scanned pages](media/sample_pages/)
 
 ### 📊 [The Analysis](analysis/)

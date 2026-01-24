@@ -5,7 +5,7 @@ This folder contains sample scanned pages from the original handwritten mathemat
 ## Access Full Original Scans
 
 **Complete set of original diary scans (read-only):**  
-🔗 [Google Drive Link - Original Diary Scans](LINK_TO_BE_ADDED)
+🔗 [Google Drive Link - Original Diary Scans](https://drive.google.com/drive/folders/1egdb69C4Lxw0iWeQmiVSNyXfpd-_Ps2O?usp=sharing)
 
 *Note: The full collection contains ~58 scanned pages. The link provides read-only access for verification and research purposes.*
 

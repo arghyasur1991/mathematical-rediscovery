@@ -105,7 +105,7 @@ The original mathematical diary was handwritten across ~90 pages between 2002-20
 - `math_research_diary.md` - Complete transcription (3200+ lines)
 
 ### Original_scans
-- **TBA - Access original scanned diary pages**: [Google Drive (read-only)](LINK_TO_BE_ADDED)
+- **Access original scanned diary pages**: [Google Drive (read-only)](https://drive.google.com/drive/folders/1egdb69C4Lxw0iWeQmiVSNyXfpd-_Ps2O?usp=sharing)
 - Contains ~58 scanned/photographed pages
 - High-resolution captures for verification and research purposes
 - **Sample pages**: Available in [media/sample_pages/](../media/sample_pages/)
