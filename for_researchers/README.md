@@ -96,7 +96,7 @@ This case study provides a "control" - what happens when a mathematically curiou
 - Analyze notation systems
 
 **You have access to**:
-- Complete diary transcription ([diary/transcription/](../diary/transcription/))
+- Complete diary transcriptions - [Volume 1](../diary/volume_1/) (structured) and [Volume 2](../diary/volume_2/) (raw notebook)
 - Comprehensive analysis ([analysis/](../analysis/))
 - Adult reflections with metacognition ([reflections/](../reflections/))
 - Timeline and context ([context/](../context/))
@@ -266,7 +266,7 @@ I'm open to academic collaborations on:
 
 | Resource | Location | Purpose |
 |----------|----------|---------|
-| Complete Diary | [diary/transcription/](../diary/transcription/) | Primary source material |
+| Complete Diaries | [Volume 1](../diary/volume_1/) & [Volume 2](../diary/volume_2/) | Primary source material |
 | Mathematical Analysis | [analysis/](../analysis/) | Detailed chapter-by-chapter breakdown |
 | Adult Reflections | [reflections/](../reflections/) | Metacognitive perspective |
 | Notation Dictionary | [context/notation_system.md](../context/notation_system.md) | Student → Classical mapping |

@@ -11,8 +11,9 @@ Between ages 11 and 16, I independently rediscovered several classical theorems 
 I created my own notation system, developed my own proof methods, and systematically explored prime numbers and Fibonacci sequences across ~90 pages of handwritten mathematical research.
 
 This repository contains:
-- 📔 Complete digitized diary with mathematical explorations ([view diary](diary/transcription/math_research_diary.md))
-- 📊 AI-generated in-depth analysis (3400+ lines) comparing my work to classical mathematics
+- 📔 **Volume 1**: Structured diary with organized chapters ([view](diary/volume_1/math_research_diary.md))
+- 📓 **Volume 2**: Raw research notebook & computational thinking ([view](diary/volume_2/README.md)) ✨ NEW
+- 📊 AI-generated in-depth analysis comparing my work to classical mathematics
 - 🤔 Adult reflections on the journey (written at age 34, 2026)
 - 🔍 Historical context and timeline
 
@@ -28,16 +29,20 @@ This isn't about claiming credit for discoveries. It's about:
 
 ## The Theorems Rediscovered
 
-| Classical Theorem | Original Mathematician | Year | My Age When Discovered | Time Gap | My Name For It |
-|-------------------|------------------------|------|------------------------|----------|----------------|
-| Fermat's Little Theorem | Pierre de Fermat | 1640 | 13 | 364 years | Theorem on R-series |
-| Euler's Totient Function | Leonhard Euler | 1763 | 13-14 | 241 years | Coprime Tendency (C_a) |
-| Wilson's Theorem | John Wilson/Lagrange | 1770 | 13-14 | 235 years | Factorial Remainder Property |
-| Legendre's Formula | Adrien-Marie Legendre | 1808 | 14-15 | 197 years | Exponent of Prime in n! |
-| Binet's Formula (structure) | Jacques Binet | 1843 | 14-16 | 162 years | Power Rule for G |
-| Cassini's Identity | Giovanni Cassini | 1680 | 14-16 | 325 years | Product Law |
-| Catalan's Identity | Eugène Catalan | 1879 | 14-16 | 126 years | Law of Means |
-| d'Ocagne's Identity | Charles d'Ocagne | 1885 | 14-16 | 120 years | Expansion Formula |
+| Classical Theorem | Original Mathematician | Year | My Age | Time Gap | My Name For It | Volume |
+|-------------------|------------------------|------|--------|----------|----------------|--------|
+| Fermat's Little Theorem | Pierre de Fermat | 1640 | 13 | 364 years | Theorem on R-series | 1 |
+| Euler's Totient Function | Leonhard Euler | 1763 | 13-14 | 241 years | Coprime Tendency (C_a) | 1 |
+| Wilson's Theorem | John Wilson/Lagrange | 1770 | 13-14 | 235 years | Factorial Remainder Property | 1 |
+| Legendre's Formula | Adrien-Marie Legendre | 1808 | 14-15 | 197 years | Exponent of Prime in n! | 1 |
+| Binet's Formula (structure) | Jacques Binet | 1843 | 14-16 | 162 years | Power Rule for G | 1 |
+| Cassini's Identity | Giovanni Cassini | 1680 | 14-16 | 325 years | Product Law | 1 |
+| Catalan's Identity | Eugène Catalan | 1879 | 14-16 | 126 years | Law of Means | 1 |
+| d'Ocagne's Identity | Charles d'Ocagne | 1885 | 14-16 | 120 years | Expansion Formula | 1 |
+| **Euler's Formula** | **Leonhard Euler** | **1740s** | **14-16** | **~260 years** | **e^(xi) = cos x + i sin x** | **2** |
+| **De Moivre's Theorem** | **Abraham de Moivre** | **1707** | **14-16** | **~300 years** | **Complex power formula** | **2** |
+| **Primitive Root Theorem** | **Carl Friedrich Gauss** | **1801** | **15-17** | **~205 years** | **Every prime has generator** | **2** |
+| **p-adic Numbers (concept)** | **Kurt Hensel** | **1897** | **15-17** | **~110 years** | **Idempotent sequences** | **2** |
 
 ## My Original Notation System
 
@@ -65,9 +70,23 @@ I didn't know the classical terminology, so I created my own:
 
 ## Repository Contents
 
-### 📔 [The Diary](diary/)
-- Complete transcription of handwritten mathematical research (3200+ lines)
-- Digitized using Gemini 3.0 Pro (January 2026)
+### 📔 The Diaries
+
+**[Volume 1: Structured Explorations](diary/volume_1/)** (2004-2005, ~90 pages)
+- Organized chapters on prime numbers and Fibonacci series
+- Clean proofs, systematic exploration
+- **Start here** for the clearest view of the rediscoveries
+- [Read Volume 1](diary/volume_1/math_research_diary.md) | [Analysis](analysis/MATHEMATICAL_ANALYSIS.md)
+
+**[Volume 2: Raw Research Notebook](diary/volume_2/)** (2004-2009, 129 pages) ✨ NEW
+- Working notebook with experimental proofs and dead ends
+- **Boolean algebra framework for branchless programming** (ages 15-17)
+- Transition from pure mathematics → computational thinking
+- Euler's formula proof, De Moivre, primitive roots, p-adic numbers
+- Shows the messy reality of mathematical exploration
+- [Read Volume 2](diary/volume_2/README.md) | [Analysis](analysis/MATHEMATICAL_ANALYSIS_VOLUME2.md)
+
+**Volume 3: Coming Soon** (136 pages pending transcription)
 - [Digitization process notes](diary/digitization_notes.md)
 
 **Original Scans**: [View all original diary pages (Google Drive - read-only)](https://drive.google.com/drive/folders/1egdb69C4Lxw0iWeQmiVSNyXfpd-_Ps2O?usp=sharing)
@@ -75,7 +94,7 @@ I didn't know the classical terminology, so I created my own:
 **Sample Pages**: [See sample scanned pages](media/sample_pages/)
 
 ### 📊 [The Analysis](analysis/)
-- AI-generated comprehensive 3400+ line mathematical analysis based on the [original diary](diary/transcription/math_research_diary.md)
+- AI-generated comprehensive 3400+ line mathematical analysis based on [Volume 1](diary/volume_1/math_research_diary.md)
 - Chapter-by-chapter breakdown
 - Comparison with classical proofs
 - Historical context
