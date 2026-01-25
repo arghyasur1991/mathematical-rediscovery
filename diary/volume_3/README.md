@@ -190,7 +190,8 @@ F₃(z) = |sin(θ/2)|
 - Some middle sections with heavy symbolic manipulation
 - Final pages may have transcription artifacts
 
-**Verification:** Original scans available in [Google Drive](https://drive.google.com/drive/folders/1egdb69C4Lxw0iWeQmiVSNyXfpd-_Ps2O?usp=sharing)
+**Verification:** Original scans available in Google Drive:
+- [Volume 3 (diary3)](https://drive.google.com/drive/folders/1Z8rhnwLfi8tm8KeSm30lc1a8hjV6ERF5?usp=sharing) - 136 pages
 
 ---
 

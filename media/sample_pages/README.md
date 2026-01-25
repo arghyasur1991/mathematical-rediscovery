@@ -4,10 +4,14 @@ This folder contains sample scanned pages from the original handwritten mathemat
 
 ## Access Full Original Scans
 
-**Complete set of original diary scans (read-only):**  
-🔗 [Google Drive Link - Original Diary Scans](https://drive.google.com/drive/folders/1egdb69C4Lxw0iWeQmiVSNyXfpd-_Ps2O?usp=sharing)
+**Complete set of original diary scans (read-only):**
 
-*Note: The full collection contains ~58 scanned pages. The link provides read-only access for verification and research purposes.*
+🔗 **Google Drive Links**:
+- [Volume 1 (diary1)](https://drive.google.com/drive/folders/1egdb69C4Lxw0iWeQmiVSNyXfpd-_Ps2O?usp=sharing) - 58 pages
+- [Volume 2 (diary2)](https://drive.google.com/drive/folders/13eS6i_ZYTVhrSu2eXApB6CAw6LEMO5oa?usp=sharing) - 129 pages
+- [Volume 3 (diary3)](https://drive.google.com/drive/folders/1Z8rhnwLfi8tm8KeSm30lc1a8hjV6ERF5?usp=sharing) - 136 pages
+
+*Note: The full collection contains 323 scanned pages across all three volumes. The links provide read-only access for verification and research purposes.*
 
 ## About These Samples
 

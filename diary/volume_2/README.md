@@ -179,7 +179,9 @@ This is a **raw transcript** with known issues:
 
 ## Authenticity Note
 
-These are **genuine teenage explorations** from 2004-2009, digitized in 2026. The handwritten originals are preserved and available via Google Drive (see [digitization notes](/diary/digitization_notes.md)).
+These are **genuine teenage explorations** from 2004-2009, digitized in 2026. The handwritten originals are preserved and available via Google Drive:
+- [Volume 2 (diary2)](https://drive.google.com/drive/folders/13eS6i_ZYTVhrSu2eXApB6CAw6LEMO5oa?usp=sharing) - 129 pages
+- See [digitization notes](/diary/digitization_notes.md) for details
 
 **Why you can trust this:**
 - Cross-references with dated diary entries from the same period

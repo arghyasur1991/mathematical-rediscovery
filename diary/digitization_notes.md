@@ -160,8 +160,11 @@ The original mathematical research spans three diaries totaling ~353 pages writt
 - `MATHEMATICAL_ANALYSIS_VOLUME3.md` - Analysis of Volume 3 (graduate-level topics)
 
 ### Original_scans
-- **All 3 Volumes**: [Google Drive (read-only)](https://drive.google.com/drive/folders/1egdb69C4Lxw0iWeQmiVSNyXfpd-_Ps2O?usp=sharing)
-- Contains ~323 scanned/photographed pages (58 + 129 + 136)
+- **Individual Volume Links (read-only)**:
+  - [Volume 1 (diary1)](https://drive.google.com/drive/folders/1egdb69C4Lxw0iWeQmiVSNyXfpd-_Ps2O?usp=sharing) - 58 pages
+  - [Volume 2 (diary2)](https://drive.google.com/drive/folders/13eS6i_ZYTVhrSu2eXApB6CAw6LEMO5oa?usp=sharing) - 129 pages
+  - [Volume 3 (diary3)](https://drive.google.com/drive/folders/1Z8rhnwLfi8tm8KeSm30lc1a8hjV6ERF5?usp=sharing) - 136 pages
+- Contains 323 scanned/photographed pages total
 - High-resolution captures for verification and research purposes
 - **Sample pages**: Available in [media/sample_pages/](../media/sample_pages/)
 

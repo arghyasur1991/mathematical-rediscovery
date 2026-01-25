@@ -101,7 +101,8 @@ I didn't know the classical terminology, so I created my own:
 - [Read Volume 3](diary/volume_3/README.md) | [Analysis](analysis/MATHEMATICAL_ANALYSIS_VOLUME3.md)
 - [Digitization process notes](diary/digitization_notes.md)
 
-**Original Scans**: [View all original diary pages (Google Drive - read-only)](https://drive.google.com/drive/folders/1egdb69C4Lxw0iWeQmiVSNyXfpd-_Ps2O?usp=sharing)
+**Original Scans**: 
+- [Volume 1 (diary1)](https://drive.google.com/drive/folders/1egdb69C4Lxw0iWeQmiVSNyXfpd-_Ps2O?usp=sharing) | [Volume 2 (diary2)](https://drive.google.com/drive/folders/13eS6i_ZYTVhrSu2eXApB6CAw6LEMO5oa?usp=sharing) | [Volume 3 (diary3)](https://drive.google.com/drive/folders/1Z8rhnwLfi8tm8KeSm30lc1a8hjV6ERF5?usp=sharing) - Google Drive (read-only)
 
 **Sample Pages**: [See sample scanned pages](media/sample_pages/)
 
