@@ -147,9 +147,14 @@ While the theorems themselves were already known, some aspects may have value:
 
 1. **Proof via Decimal Expansion**: My proof of Fermat's Little Theorem using decimal period properties is pedagogically interesting
 2. **M-series Analysis**: Frequency distribution of quotients in division - potentially original observation
-3. **Notation as Discovery Tool**: How creating your own framework enables insight
-4. **R-series Approach to Wilson's Theorem**: Novel proof method
-5. **Compound π-function**: Original generalization of multiplicative order
+3. **Boolean Algebra Framework for Programming** (Volume 2, ages 15-17): Mathematical framework expressing conditional logic and control flow as pure algebraic expressions
+   - Relational functions ($R_f$) encoding boolean conditions as arithmetic
+   - Branchless computation: eliminating if-then-else with pure math
+   - Loop-as-infinite-series formulation
+   - **Note**: Similar to known branchless programming techniques (1980s+), but independently derived from first principles
+4. **Notation as Discovery Tool**: How creating your own framework enables insight
+5. **R-series Approach to Wilson's Theorem**: Novel proof method
+6. **Compound π-function**: Original generalization of multiplicative order
 
 ## The Approach
 
