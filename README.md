@@ -1,18 +1,22 @@
 # Mathematical Rediscovery: A Teenage Journey Through Number Theory
 
-**Age 11-16 (2002-2007)** | **Before knowing classical names** | **~90 pages handwritten**
+**Age 11-18 (2002-2009)** | **Three volumes, 353 pages** | **Independent → Computational → Classical**
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 ## The Story
 
-Between ages 11 and 16, I independently rediscovered several classical theorems in number theory—including **Fermat's Little Theorem**, **Euler's Totient Function**, **Wilson's Theorem**, and multiple **Fibonacci identities**—without knowing they had already been discovered centuries ago.
+Between ages 11 and 18, I independently explored mathematics across three research diaries (353 handwritten pages), rediscovering classical theorems, inventing my own notation, and developing original approaches—culminating in work on quadratic reciprocity, zeta functions, and Fermat's Last Theorem by age 17.
 
-I created my own notation system, developed my own proof methods, and systematically explored prime numbers and Fibonacci sequences across ~90 pages of handwritten mathematical research.
+**The Journey:**
+- **Volume 1** (ages 13-14): Independent rediscovery before knowing classical names
+- **Volume 2** (ages 13-18): Computational thinking & boolean algebra for programming
+- **Volume 3** (ages 16-18): Graduate-level mathematics integrating classical knowledge
 
 This repository contains:
 - 📔 **Volume 1**: Structured diary with organized chapters ([view](diary/volume_1/math_research_diary.md))
-- 📓 **Volume 2**: Raw research notebook & computational thinking ([view](diary/volume_2/README.md)) ✨ NEW
+- 📓 **Volume 2**: Raw research notebook & computational thinking ([view](diary/volume_2/README.md))
+- 📕 **Volume 3**: Advanced mathematics & classical integration ([view](diary/volume_3/README.md)) ✨ NEW
 - 📊 AI-generated in-depth analysis comparing my work to classical mathematics
 - 🤔 Adult reflections on the journey (written at age 34, 2026)
 - 🔍 Historical context and timeline
@@ -78,7 +82,7 @@ I didn't know the classical terminology, so I created my own:
 - **Start here** for the clearest view of the rediscoveries
 - [Read Volume 1](diary/volume_1/math_research_diary.md) | [Analysis](analysis/MATHEMATICAL_ANALYSIS.md)
 
-**[Volume 2: Raw Research Notebook](diary/volume_2/)** (2004-2009, 129 pages) ✨ NEW
+**[Volume 2: Raw Research Notebook](diary/volume_2/)** (2004-2009, 129 pages)
 - Working notebook with experimental proofs and dead ends
 - **Boolean algebra framework for branchless programming** (ages 15-17)
 - Transition from pure mathematics → computational thinking
@@ -86,7 +90,15 @@ I didn't know the classical terminology, so I created my own:
 - Shows the messy reality of mathematical exploration
 - [Read Volume 2](diary/volume_2/README.md) | [Analysis](analysis/MATHEMATICAL_ANALYSIS_VOLUME2.md)
 
-**Volume 3: Coming Soon** (136 pages pending transcription)
+**[Volume 3: Advanced Mathematics](diary/volume_3/)** (2007-2009, 136 pages) ✨ NEW
+- Most mathematically advanced volume (ages 16-18, Class 11-12)
+- Post-RMO/INMO work integrating classical terminology with personal notation
+- **Quadratic Reciprocity derivation** (the "Golden Theorem")
+- **Fermat's Last Theorem explorations** (unsolved until 1995!)
+- **Zeta function investigations** (Riemann Hypothesis territory)
+- Fuzzy logic + complex analysis extensions
+- Shows culmination: classical mastery + independent thinking
+- [Read Volume 3](diary/volume_3/README.md) | [Analysis](analysis/MATHEMATICAL_ANALYSIS_VOLUME3.md)
 - [Digitization process notes](diary/digitization_notes.md)
 
 **Original Scans**: [View all original diary pages (Google Drive - read-only)](https://drive.google.com/drive/folders/1egdb69C4Lxw0iWeQmiVSNyXfpd-_Ps2O?usp=sharing)
