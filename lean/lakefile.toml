@@ -1,0 +1,13 @@
+name = "rediscovery"
+defaultTargets = ["Rediscovery"]
+
+# Lean and Mathlib are pinned together: this is the Mathlib commit of the v4.36.0 release.
+# Change lean-toolchain and this revision together or not at all.
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+# The three notebooks (2002-2009), formalized following the notebook's own arguments.
+[[lean_lib]]
+name = "Rediscovery"

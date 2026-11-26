@@ -17,6 +17,7 @@ This repository contains:
 - 📔 **Volume 1**: Structured diary with organized chapters ([view](diary/volume_1/math_research_diary.md))
 - 📓 **Volume 2**: Raw research notebook & computational thinking ([view](diary/volume_2/README.md))
 - 📕 **Volume 3**: Advanced mathematics & classical integration ([view](diary/volume_3/README.md)) ✨ NEW
+- ✅ A [Lean 4 formalization](lean/README.md) that checks every result of the three volumes by machine
 - 📊 AI-generated in-depth analysis comparing my work to classical mathematics
 - 🤔 Adult reflections on the journey (written at age 34, 2026)
 - 🔍 Historical context and timeline
@@ -105,6 +106,13 @@ I didn't know the classical terminology, so I created my own:
 - [Volume 1 (diary1)](https://drive.google.com/drive/folders/1egdb69C4Lxw0iWeQmiVSNyXfpd-_Ps2O?usp=sharing) | [Volume 2 (diary2)](https://drive.google.com/drive/folders/13eS6i_ZYTVhrSu2eXApB6CAw6LEMO5oa?usp=sharing) | [Volume 3 (diary3)](https://drive.google.com/drive/folders/1Z8rhnwLfi8tm8KeSm30lc1a8hjV6ERF5?usp=sharing) - Google Drive (read-only)
 
 **Sample Pages**: [See sample scanned pages](media/sample_pages/)
+
+### ✅ [Lean Formalization](lean/)
+- Every result of the three volumes stated and proved in Lean 4: 2,131 results, about 4,000 machine-checked theorems
+- Follows the notebook's own argument wherever there is one (63% of the results)
+- Marks honestly where a proof has a gap and where a statement is wrong as written, with counterexamples
+- Ends with the law of quadratic reciprocity, assembled from the notebooks' own steps
+- [Read the summary](lean/README.md)
 
 ### 📊 [The Analysis](analysis/)
 - AI-generated comprehensive 3400+ line mathematical analysis based on [Volume 1](diary/volume_1/math_research_diary.md)
