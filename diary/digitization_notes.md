@@ -46,71 +46,30 @@ The original mathematical research spans three diaries totaling ~353 pages writt
 
 ## Digitization Method
 
-### Step 1: Scanning/Photography
-- Original diary pages photographed/scanned
-- High resolution captures to preserve handwriting detail
-- ~58 image files created, cleaned and rotated as needed.
+### Step 1: Photographs
+- Every page of Volume 1 and every two-page spread of Volumes 2 and 3 was photographed
+- The photographs are public (see "Original_scans" below)
 
-### Step 2: Transcription (Gemini 3.0 Pro)
-- **Tool Used**: Google Gemini 3.0 Pro (gemini.com)
-- **Date**: January 2026
-- **Process**: 
-  - Uploaded images to Gemini
-  - Requested transcription with special attention to mathematical notation
-  - Gemini converted handwritten content to Markdown
+### Step 2: Transcription
+- The handwriting was transcribed to Markdown, with the mathematics in LaTeX, with AI assistance
 
-### Step 3: AI driven Review and Correction (Claude 4.5 Sonnet)
-- Reviewed transcription for accuracy
-- Corrected obvious errors
-- Preserved mathematical notation using LaTeX/Markdown
-- Added page numbers and chapter markers
-- Verified formulas and equations
+### Step 3: Page-by-page check
+- Every photographed page was compared with its transcript, line by line
+- The transcript follows the page: its wording, its symbols and the order of its lines
+- The results were then checked one by one in Lean 4 ([/lean](../lean/README.md))
 
 ---
 
-## Transcription Accuracy
+## How to Read the Transcripts
 
-### Volume 1 (Structured Diary)
-- **Overall Accuracy**: ~98%
-- Most theorems, proofs, and formulas transcribed correctly
-- Clean handwriting, organized structure made transcription easier
-- Minimal corrections needed
-
-### Volume 2 (Raw Notebook)
-- **Overall Accuracy**: ~95%
-- More challenging due to:
-  - Rougher handwriting in experimental sections
-  - Complex nested formulas
-  - Margin notes and corrections
-  - Incomplete derivations (intentionally left as-is)
-- Later pages (4500+) may have more transcription errors
-
-### Volume 3 (Advanced Mathematics)
-- **Overall Accuracy**: ~93%
-- Most challenging due to:
-  - Very advanced mathematical notation
-  - Graduate-level content (quadratic reciprocity, zeta function)
-  - Dense symbolic manipulation
-  - Mix of classical and personal notation
-- Some sections may have notation ambiguities
-
-### Hallucinations and Errors
-
-**Yes, there ARE transcription errors.** This is actually evidence of authenticity.
-
-**Types of Errors**:
-1. **Handwriting Misreads**: Gemini occasionally misread handwritten numbers or symbols
-2. **Formula Ambiguities**: Some complex formulas needed human interpretation
-3. **Context Gaps**: Crossed-out sections or margin notes sometimes missed
-4. **Hallucinations**: AI occasionally "filled in" unclear sections (these were corrected)
-
-### What Was Corrected
-
-- Obvious mathematical errors in transcription
-- Misread numbers or variables
-- Formula structure issues
-- LaTeX notation formatting
-- Chapter/section organization
+- **Page labels**: Volume 1 marks each page as `**Page N**`. Volumes 2 and 3 name the photograph and the side,
+  for example [`page12.jpg`, left-hand page]
+- **Struck-out text**: ~~shown like this~~ where it is struck out in the notebook
+- **Remarks in [square brackets]** describe the page: a drawn box, an insertion, a figure, a word written over
+  another
+- **[Note]**: a line that begins **[Note]** is an editorial note, usually on a slip or a gap in the notebook's own
+  text
+- **Volume 2** was written from both ends of the book; a note in the transcript marks where the forward part ends
 
 ### What Was NOT Changed
 
@@ -118,6 +77,7 @@ The original mathematical research spans three diaries totaling ~353 pages writt
 - Proof structure and logic
 - My original notation (ORV, R-series, etc.)
 - The progression and development of ideas
+- Slips in the notebooks: they are left as written and marked with a note
 
 ---
 
@@ -136,7 +96,7 @@ The original mathematical research spans three diaries totaling ~353 pages writt
 
 ### Structure
 
-- **Page markers**: `**Page N**` to show diary page boundaries
+- **Page markers**: `**Page N**` (Volume 1) or the name of the photograph (Volumes 2 and 3) at each page boundary
 - **Chapter headers**: Preserved original structure
 - **Sections**: Numbered as in original (Theorem 1, Proof, etc.)
 - **Personal entries**: Mixed in where they appeared originally
@@ -146,13 +106,20 @@ The original mathematical research spans three diaries totaling ~353 pages writt
 ## What's Included in Repository
 
 ### `/diary/volume_1/`
-- `math_research_diary.md` - Complete Volume 1 transcription (3200+ lines)
+- `math_research_diary.md` - Complete Volume 1 transcription (3,404 lines)
 - Organized chapters on prime numbers and Fibonacci
 
 ### `/diary/volume_3/`
-- `advanced_mathematics.md` - Complete Volume 3 transcription (5256 lines)
+- `advanced_mathematics.md` - Complete Volume 3 transcription (5,945 lines)
 - Most advanced work: quadratic reciprocity, zeta function, FLT
-- See [Volume 3 README](../volume_3/README.md) for context and quality notes
+- See [Volume 3 README](../volume_3/README.md) for context
+
+### `/diary/volume_2/`
+- `raw_research_notebook.md` - Complete Volume 2 transcription (5,428 lines)
+- See [Volume 2 README](../volume_2/README.md) for context
+
+### `/lean/`
+- The Lean 4 formalization of all three volumes; see its [README](../lean/README.md)
 
 ### `/analysis/`
 - `MATHEMATICAL_ANALYSIS.md` - In-depth analysis of Volume 1 (3400+ lines)
@@ -168,56 +135,14 @@ The original mathematical research spans three diaries totaling ~353 pages writt
 - High-resolution captures for verification and research purposes
 - **Sample pages**: Available in [media/sample_pages/](../media/sample_pages/)
 
-### Volume 3 - Coming Soon
-- 136 images prepared
-- Awaiting transcription
-
----
-
-## Known Issues
-
-### 1. Therefore Symbol (∴)
-- Original diary used "3 dot notation" for "therefore"
-- Transcription sometimes placed this on same line or separate line
-- Manually corrected most instances but some formatting inconsistencies may remain
-
-### 2. Line Spacing
-- Original handwriting had natural spacing
-- Transcription to Markdown required formatting decisions
-- Line breaks may not perfectly match original visual layout
-
-### 3. Margin Notes
-- Original had some margin notes and corrections
-- Some may be missing from transcription
-- Major content preserved but minor annotations may be lost
-
-### 4. Crossed-Out Sections
-- Original shows mathematical exploration (wrong starts, corrections)
-- Transcription primarily captures final version
-- Some correction process lost
-
 ---
 
 ## Verification
 
-If you need to verify transcription accuracy:
-
-1. **Original scans** will be provided in repository
-2. **Spot-check** any section against original
-3. **Mathematical correctness** can be verified independently
-4. **Contact** for access to physical diary if needed for academic research
-
----
-
-## Future Work
-
-All three volumes now complete!
-
-### Potential Enhancements
-- Better formatting of complex multi-line formulas
-- Interactive formula rendering
-- Cross-reference navigation between volumes
-- Detailed topic indexing across all 13,000+ lines
+1. **Photographs** of every page are linked above; the transcript names the photograph of each page
+2. **Any passage** can be compared with its page
+3. **The mathematics** is checked by machine in [/lean](../lean/README.md)
+4. **Contact** for access to the physical notebooks if needed for academic research
 
 ---
 
@@ -226,26 +151,26 @@ All three volumes now complete!
 ### Volume 1
 - **Transcription Date**: January 24, 2026
 - **Images**: 58 pages
-- **Output**: ~3200 lines
+- **Output**: 3,404 lines
 - **Time Investment**: ~10-15 hours
 
 ### Volume 2
 - **Transcription Date**: January 25, 2026
 - **Images**: 129 pages
-- **Output**: ~4800 lines
+- **Output**: 5,428 lines
 - **Time Investment**: ~15-20 hours
 
 ### Volume 3
 - **Transcription Date**: January 25, 2026
 - **Images**: 136 pages
-- **Output**: ~5256 lines
+- **Output**: 5,945 lines
 - **Time Investment**: ~20-25 hours
 
 ### Combined Stats
 - **Tool**: Gemini 3.0 Pro (transcription) + Claude 4.5 Sonnet (analysis)
 - **Transcriber**: Arghya Sur (original author)
 - **Format**: Markdown with LaTeX math notation
-- **Total Lines**: ~13,000 lines transcribed, ~5,300 lines analysis
+- **Total Lines**: 14,777 lines transcribed, ~5,300 lines analysis
 - **Total Pages**: 323 pages (58 + 129 + 136)
 - **Total Time**: ~50-60 hours across all three volumes
 
@@ -253,7 +178,7 @@ All three volumes now complete!
 
 ## Contact
 
-For questions about transcription accuracy or access to original materials:
+For questions about the transcripts or access to original materials:
 
 **Arghya Sur**  
 arghyaknight@gmail.com

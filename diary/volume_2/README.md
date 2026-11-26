@@ -3,7 +3,7 @@
 **Period:** 2004-2009 (Ages 13-18)  
 **Pages:** 129 handwritten pages  
 **Style:** Working notebook, experimental proofs, computational thinking  
-**Transcription:** Gemini 3.0 Pro (January 2026)
+**Transcription:** checked page by page against the photographs
 
 ---
 
@@ -60,12 +60,15 @@ This bridge is rarely documented in teenage mathematical work.
 
 ## ⚠️ Reader's Guide
 
-### Quality Warning
+### About the transcript
 
-This is a **raw transcript** with known issues:
-- ✅ **Reliable sections:** Boolean algebra (§8-11), Euler's formula proof (§1.5), Fibonacci theory (§3)
-- ⚠️ **Fragmentary sections:** Some summation formulas (§2), later quadratic residue calculations (§7)
-- ❌ **Transcription artifacts:** Lines 4500+ may have errors, some diagrams missing
+The transcript follows the notebook page by page: every page was compared with its photograph, and each page
+is labelled with the photograph it is on. ~~Struck-out text~~ is struck out in the notebook, remarks in
+[square brackets] describe the page, and a line beginning **[Note]** marks a slip or a gap in the notebook's own
+text, which is left as written. Every result is checked in the [Lean formalization](/lean/README.md).
+
+This is a working notebook: some derivations are unfinished, some are abandoned, and a few statements are wrong
+as written. That is part of what it shows.
 
 ### Recommended Reading Paths
 
@@ -193,10 +196,10 @@ These are **genuine teenage explorations** from 2004-2009, digitized in 2026. Th
 
 ## Files in This Volume
 
-- **[raw_research_notebook.md](raw_research_notebook.md)** - Full transcription (4,825 lines)
+- **[raw_research_notebook.md](raw_research_notebook.md)** - Full transcription (5,428 lines)
 - **[/analysis/MATHEMATICAL_ANALYSIS_VOLUME2.md](/analysis/MATHEMATICAL_ANALYSIS_VOLUME2.md)** - Guided analysis with highlights (950 lines)
 
-**Next:** [Volume 3 - Coming Soon](/diary/volume_3/) (136 pages, pending transcription)
+**Next:** [Volume 3](/diary/volume_3/)
 
 ---
 

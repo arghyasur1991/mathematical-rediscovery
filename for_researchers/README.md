@@ -227,7 +227,7 @@ I'm open to academic collaborations on:
 
 ⚠️ **Context Dependence**: Pre-internet era, specific family environment, cultural context (Bengali science magazines)
 
-⚠️ **Transcription Errors**: Diary digitized via Gemini 3.0 Pro may have some errors (though mathematical content is ~98% accurate)
+ℹ️ **Transcripts and proofs**: the transcripts were checked page by page against the photographs, and every result is checked in the [Lean formalization](../lean/README.md), which marks where a proof has a gap or a statement is wrong as written
 
 ---
 

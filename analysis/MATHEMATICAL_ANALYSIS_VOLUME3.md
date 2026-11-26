@@ -180,7 +180,7 @@ An hypothesis about determinant structure and matrix operations.
 
 ### Key Hypothesis
 
-**Theorem 1 (Lines 1023-1037):**
+**Theorem 1 (Lines 1181-1194):**
 
 For certain matrix structures, you conjecture relationships between:
 - Determinant values

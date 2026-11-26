@@ -410,7 +410,7 @@ $\left(\frac{a}{p}\right) = a^{(p-1)/2} \bmod p$
 
 **Notation:** $^mN_P$ = "Order of $m$ modulo $P$"
 
-**Major Theorem (Lines 4207-4220):**
+**Major Theorem (Lines 4715-4728):**
 
 "For every prime number $P$, there's at least one number $r < P$ such that $^rN_P = P-1$"
 
@@ -728,14 +728,14 @@ Developing convergence criteria for infinite series from scratch.
 #### 13.2 Convergence Conditions
 **Lines ~396-428**
 
-**"Generalized condition" (Lines 396-411):**
+**"Generalized condition" (Lines 514-528):**
 
 If for some large $n$:
 $\frac{a_{n+1}}{a_n} < \frac{1}{k}$ where $k > 1$
 
 Then series converges.
 
-**"More exact condition (final)" (Lines 423-428):**
+**"More exact condition (final)" (Lines 536-544):**
 
 More precise formulation involving ratios and products.
 
@@ -897,7 +897,6 @@ This diary demonstrates:
 ### Sections with Possible Errors
 - Some summation formulas (§2) - notation inconsistencies
 - Later pages of quadratic residue calculations (§7) - incomplete derivations
-- Final pages (lines 4500+) - may contain transcription artifacts
 
 ### Missing Context
 - Few diagrams transcribed (noted as "[Diagram]" in text)
